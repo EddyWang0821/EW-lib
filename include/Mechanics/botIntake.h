@@ -7,10 +7,6 @@ namespace botintake {
 
 	void setState(int, double = 0);
 
-	void setState2(int, double = 0);
-
-	void setState3(int, double = 0);
-
 	void switchMode();
 
 	void setHookMode(int);
