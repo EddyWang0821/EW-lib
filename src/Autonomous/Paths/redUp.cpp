@@ -15,38 +15,38 @@ void autonpaths::runAutonRedUp() {
 	// Grab goal
 	setGoalClampState(1, 1.4);
 	driveAndTurnDistanceTiles(-1.73, -115.0, 38.0, 15.0, defaultMoveTilesErrorRange, 2.0);
-	// turnToAngle(-80.0, -halfRobotLengthIn * 1.0);
 	task::sleep(200);
 
 	// Intake middle up
+	turnToAngle(44.0);
 	setIntakeState(1);
-	turnToAngle(53.0);
-	driveAndTurnDistanceTiles(0.70, 53.0, 60.0, 100.0, defaultMoveTilesErrorRange, 1.5);
-	driveAndTurnDistanceTiles(-0.16, 53.0, 50.0, 100.0, defaultMoveTilesErrorRange, 1.5);
+	driveAndTurnDistanceTiles(0.85, 44.0, 60.0, 100.0, defaultMoveTilesErrorRange, 1.5);
+	driveAndTurnDistanceTiles(-0.12, 44.0, 50.0, 100.0, defaultMoveTilesErrorRange, 1.5);
 
 	// Intake 2nd middle up
-	turnToAngle(0.0);
-	turnToAngleVelocity(35.0, 80.0, halfRobotLengthIn * 1.37);
+	turnToAngleVelocity(5.0, 40.0);
+	turnToAngleVelocity(40.0, 90.0, halfRobotLengthIn * 1.25);
+	task::sleep(100);
 
 	// Intake left up
-	turnToAngle(-90.0);
-	driveAndTurnDistanceTiles(1.3, -90.0, 100.0, 100.0, defaultMoveTilesErrorRange, 1.5);
+	turnToAngleVelocity(-70.0, 40.0);
+	driveAndTurnDistanceTiles(1.3, -80.0, 60.0, 100.0, defaultMoveTilesErrorRange, 1.5);
 
 	// Intake corner
 	setArmHangState(1);
 	turnToAngle(-50.0);
-	driveAndTurnDistanceTiles(1.65, -50.0, 80.0, 100.0, defaultMoveTilesErrorRange, 1.0);
-	driveAndTurnDistanceTiles(0.3, -50.0, 100.0, 100.0, defaultMoveTilesErrorRange, 0.2);
+	driveAndTurnDistanceTiles(0.95, -50.0, 80.0, 100.0, defaultMoveTilesErrorRange, 1.0);
 	task::sleep(200);
-	driveAndTurnDistanceTiles(-0.50, -50.0, 60.0, 100.0, defaultMoveTilesErrorRange, 1.0);
+	driveAndTurnDistanceTiles(1.0, -45.0, 40.0, 100.0, defaultMoveTilesErrorRange, 0.5);
+	task::sleep(600);
+	driveAndTurnDistanceTiles(-0.50, -42.0, 60.0, 100.0, defaultMoveTilesErrorRange, 1.0);
 
 	// Touch ladder
-	turnToAngle(130.0);
+	turnToAngle(-42.0);
 	while (autontimer.value() < 13.0) {
 		task::sleep(20);
 	}
-	setArmHangState(0);
-	setIntakeState(0, 0.6);
-	driveAndTurnDistanceTiles(2.2, 130.0, 100.0, 100.0, defaultMoveTilesErrorRange, 1.5);
-	driveAndTurnDistanceTiles(0.5, 130.0, 50.0, 100.0, defaultMoveTilesErrorRange, 1.0);
+	setArmHangState(0, 0.5);
+	setIntakeState(0, 0.5);
+	driveAndTurnDistanceTiles(-2.24, -42.0, 100.0, 100.0, defaultMoveTilesErrorRange, 1.6);
 }
