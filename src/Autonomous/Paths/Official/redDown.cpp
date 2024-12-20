@@ -65,6 +65,7 @@ namespace {
 		waitUntil(_linearPathDistanceError < 0.15);
 		setSwing2State(1);
 		turnToAngle(68);
+		wait(autonvals::rushGoalDeployDelay_msec, msec);
 
 		// Go back & un-deploy
 		waitUntil(_isDriveTurnSettled);
