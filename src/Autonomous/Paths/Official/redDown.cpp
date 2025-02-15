@@ -31,7 +31,6 @@ void autonpaths::runAutonRedDown() {
 
 
 	/* Auton */
-	// loadPaths(1);
 	doAuton();
 }
 
