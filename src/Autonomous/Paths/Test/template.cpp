@@ -4,8 +4,6 @@ namespace {
 using namespace autonpaths;
 using namespace autonpaths::pathbuild;
 
-void loadPaths(int section);
-
 void doAuton();
 }
 
@@ -26,22 +24,13 @@ void autonpaths::runTemplate() {
 
 
 	/* Auton */
-	loadPaths(1);
 	doAuton();
 }
 
 namespace {
-void loadPaths(int section) {
-	// Clear
-	clearLinear();
-
-	if (section == 1) {
-		// Grab goal
-
-	}
-}
 
 void doAuton() {
 
 }
+
 }
