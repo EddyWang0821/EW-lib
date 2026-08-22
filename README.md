@@ -1,11 +1,3 @@
-![Lady Brown (red) and Fish Mech (blue)](/docs/assets/high-stakes-repo-thumbnail.png "High Stakes fan art")
-
-# VEX High Stakes
-
-The repository for PAS1's newest robot program in 2024-25 VEX Robotics - High Stakes.
-
-Our team id is [96969Y](https://www.robotevents.com/teams/VRC/96969Y). Check out [our website](https://mariochao.github.io/vex-pas1/)!
-
 
 ## Configuration
 
@@ -25,7 +17,7 @@ Modify robot specifications, chassis sensors, odometry, and auton settings in [c
 
 ## About
 
-Our main control program is organized into the categories [`Autonomous`](./include/Autonomous/), [`Controller`](./include/Controller/), [`Mechanics`](./include/Mechanics/), and [`MatchSequence`](./include/MatchSequence/).
+My main control program is organized into the categories [`Autonomous`](./include/Autonomous/), [`Controller`](./include/Controller/), [`Mechanics`](./include/Mechanics/), and [`MatchSequence`](./include/MatchSequence/).
 
 The utility functions are organized into [`Aespa-Lib`](./include/Aespa-Lib/), [`Pas1-Lib`](./include/Pas1-Lib/), [`Sensors`](./include/Sensors/), [`Utilities`](./include/Utilities/), and [`Gfx-Lib`](./include/Gfx-Lib/).
 
@@ -37,7 +29,7 @@ The utility functions are organized into [`Aespa-Lib`](./include/Aespa-Lib/), [`
 
 ## Resources
 
-Here's some tools that we used during our robot's development.
+some tools that to be used for my robot's development.
 
 - [VEX Path Planner (Scratch tool)](https://scratch.mit.edu/projects/921506148/) for path planning and autonomous
 - [Image Array (Web tool)](https://mariochao.github.io/image-array/) for converting images to arrays for drawing
@@ -46,7 +38,7 @@ Here's some tools that we used during our robot's development.
 
 ## Other Programs
 
-Repositories that may help in your coding journey.
+other helpful repos:
 
 - [Vex Library Test](https://github.com/MarioChao/Vex-Library-Test) - code written in C++11 that can be tested locally (**without** V5 Brain):
 	- Aespa Library - geometry, utilities, & units
